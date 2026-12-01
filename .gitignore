@@ -1,0 +1,13 @@
+# The three repositories, each cloned here separately
+/artwork-creator-app/
+/artwork-creator-plugins/
+/artwork-creator-templates/
+
+# Per-computer files
+.claude/settings.local.json
+.claude/.cc-writes/
+.idea/
+.vscode/
+
+.envrc
+.env
