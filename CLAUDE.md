@@ -29,6 +29,12 @@ and run git commands inside the one you are changing: commit to each on its own.
   is often behind).
 - Before changing a repository, check `git status`: the user may have uncommitted work.
 
+## Secrets
+
+Never read `.env` or `.envrc` files, in this folder or any repository: not with a file
+read, `cat`, `grep`, `source` or any other command, not even in part. They hold
+per-computer secrets and settings. If a task needs a value from one, ask the user.
+
 ## Which repository
 
 - When the user says "the fix", "the test" or "CI", check which repository they mean
